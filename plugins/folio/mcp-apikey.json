@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "folio": {
+      "type": "http",
+      "url": "https://folio-lyart-one.vercel.app/api/mcp",
+      "headers": { "Authorization": "Bearer ${FOLIO_API_KEY}" }
+    }
+  }
+}

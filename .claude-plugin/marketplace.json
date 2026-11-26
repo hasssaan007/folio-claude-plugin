@@ -1,0 +1,12 @@
+{
+  "name": "folio-tools",
+  "description": "Connect Claude to Folio, the company operating system",
+  "owner": { "name": "Folio" },
+  "plugins": [
+    {
+      "name": "folio",
+      "source": "./plugins/folio",
+      "description": "Connect Claude to your Folio company: books, stock, people, marketing and sign, with workflows for the month-end close, payroll, campaigns and stock checks."
+    }
+  ]
+}

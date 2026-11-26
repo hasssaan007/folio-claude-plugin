@@ -1,0 +1,9 @@
+{
+  "name": "folio",
+  "displayName": "Folio",
+  "version": "1.0.0",
+  "description": "Connect Claude to your Folio company. Look up and work in the books, stock, people, marketing and sign as yourself, with workflows for the month-end close, payroll, campaigns and stock checks.",
+  "author": { "name": "Folio" },
+  "homepage": "https://folio-lyart-one.vercel.app/dashboard/connect",
+  "keywords": ["folio", "erp", "accounting", "inventory", "hr", "mcp"]
+}
